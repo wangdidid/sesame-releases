@@ -12,12 +12,12 @@ permissions:
   contents: write
 
 concurrency:
-  group: onto-verified-macos
+  group: onto-verified-macos-0.46.17-beta
   cancel-in-progress: false
 
 jobs:
   macos:
-    runs-on: macos-14
+    runs-on: macos-26
     timeout-minutes: 60
     defaults:
       run:
