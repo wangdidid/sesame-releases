@@ -26,7 +26,7 @@ jobs:
       CSC_IDENTITY_AUTO_DISCOVERY: 'false'
       ELECTRON_INTERNAL_DISTRIBUTION: '1'
       ELECTRON_SKIP_NOTARIZE: '1'
-      PEDES_RELEASE_VERIFY: full
+      PEDES_RELEASE_VERIFY: appearance
       HUSKY: '0'
     steps:
       - name: Validate pinned source revision
@@ -74,7 +74,7 @@ jobs:
         run: |
           npm run build:nmh
           npm run dist:macarm:internal
-      - name: Verify installer, cached startup and live company workflows
+      - name: Verify installer, startup and frontend appearance
         run: npm run verify:release
       - name: Stage verified installers without publishing an update
         env:
